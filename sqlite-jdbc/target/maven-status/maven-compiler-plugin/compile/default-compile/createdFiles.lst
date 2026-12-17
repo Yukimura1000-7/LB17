@@ -1,0 +1,7 @@
+com/example/model/Task.class
+com/example/model/TaskDatabase.class
+com/example/App.class
+module-info.class
+com/example/vm/TaskViewModel.class
+com/example/view/TodoView$1.class
+com/example/view/TodoView.class
